@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fuel Prediction App</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .container {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+      width: 450px;
+      text-align: center;
+    }
+    h1 {
+      color: #333;
+      margin-bottom: 20px;
+    }
+    input[type="file"] {
+      margin: 15px 0;
+    }
+    button {
+      margin: 8px;
+      padding: 12px 18px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 15px;
+      transition: 0.2s;
+    }
+    .upload-btn {
+      background: #007bff;
+      color: white;
+    }
+    .upload-btn:hover {
+      background: #0056b3;
+    }
+    .predict-btn {
+      background: #28a745;
+      color: white;
+    }
+    .predict-btn:hover {
+      background: #1e7e34;
+    }
+    .download-btn {
+      background: #ffc107;
+      color: black;
+    }
+    .download-btn:hover {
+      background: #e0a800;
+    }
+    .message {
+      margin-top: 20px;
+      font-weight: bold;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+      <meta charset="UTF-8">
+      <title>Fuel Prediction App</title>
+      <link rel="stylesheet" href="static/style.css">
+    </head>
+    <body>
+      <div class="container">
+        <h1>Fuel Prediction App</h1>
+        <form id="uploadForm" onsubmit="event.preventDefault(); uploadFile();">
+          <input type="file" id="fileInput" accept=".csv" />
+          <br>
+          <button class="upload-btn" type="submit">Upload CSV</button>
+        </form>
+        <button class="predict-btn" onclick="predict()">Predict</button>
+        <button class="download-btn" onclick="downloadPredictions()">Download Output</button>
+        <div class="message" id="message"></div>
+      </div>
+      <script src="static/app.js"></script>
+    </body>
+    </html>
+      showMessage("Uploading...");
